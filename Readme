@@ -1,0 +1,39 @@
+# formulario-de-registro de hotel
+programa que registra y calcula el total a pagar segun los servicios requeridos en el hotel 
+
+## Autor
+**DANIEL EDUARDO DUPUY**
+
+## Descripción
+
+Este proyecto consiste en un programa que funciona como formulario para registrar huéspedes en un hotel tomando como datos sus nombres, número telefónico,noches de estadía,entre otros 
+
+ Funciones
+- Registrar nombre.
+- Registrar Numero telefonico
+- registrar la cantidad de noches de estadía 
+- validar la existencia de un nombre y un numero.
+- Mostrar una lista con importe, ITBIS, descuento y total 
+- Calcular el precio total.
+- Mostrar el precio total a pagar.
+- Mostrar la lista actualizada.
+- limpiar los datos para agregar nuevos
+
+## Datos de entrada
+- Nombre
+- numero telefonico
+- cantidad de noches
+- tipo de habitación seleccionado 
+
+
+## Datos de salida
+- cantidad de registros 
+- importe
+- Descuento
+-ITBIS
+- total 
+
+
+## Tecnologías utilizadas
+- Lenguaje: C#
+- Entorno de desarrollo: Visual Studio
